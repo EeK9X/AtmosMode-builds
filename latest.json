@@ -1,0 +1,6 @@
+{
+  "version": "3.1.5",
+  "notes": "Updates no longer need an access token (the old one is deleted)\nThe icon in About is drawn correctly\nAbout has an Update channel choice: Stable or Experimental",
+  "zip": "AtmosMode-3.1.5-portable.zip",
+  "sha256": "fe03175f860c5dff55fe4b529939fd653359f38c09e86089154fd167baea5072"
+}
