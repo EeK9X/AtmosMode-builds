@@ -1,7 +1,7 @@
 {
-  "version": "3.1.6",
+  "version": "4.0.0",
   "channel": "experimental",
-  "notes": "Options > Text size: 100% to 175%; the window opens at that size and its content scales when you make it wider or narrower\nExperimental: Options > Experimental features stay off until you tick them",
-  "zip": "AtmosMode-3.1.6-experimental-portable.zip",
-  "sha256": "298000a5d098cea5876798087003c0f4db885d72085421a797791d58742e23a9"
+  "notes": "Atmos Mode is now called Aether; your settings, games and shortcuts are kept\nFix 7.1 turns only the Denon off and on when switching inputs doesn't bring 7.1 back\nUpdate Atmos list: the Xbox store result shows, \"new\" counts only games new to your list, no empty gap\nOptions > Advanced: quick TV sound at shutdown and learning the Denon layout without saving it (off until ticked)\nOptions > Open DRIP finds DRIP\nDark drop-down lists, tick boxes and scroll bars",
+  "zip": "Aether-4.0.0-experimental-portable.zip",
+  "sha256": "6d23bd3f4c554e642b9a97e466d34157e5bda6b16305cf878cf375ee12500fa8"
 }
