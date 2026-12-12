@@ -1,7 +1,7 @@
 {
-  "version": "4.0.1",
+  "version": "4.1.0",
   "channel": "experimental",
-  "notes": "Text is larger and easier to read (14 px, Windows 11 style)",
-  "zip": "Aether-4.0.1-experimental-portable.zip",
-  "sha256": "93ef3ab487515119ee4b9ce0e25fc7f74969999d116248113bd3aa87068531c6"
+  "notes": "New look: tabs for Games, Settings and About replace the Options menu. One update channel.",
+  "zip": "Aether-4.1.0-portable.zip",
+  "sha256": "40496fe49abdfb5c55993e514e1d73f1369a09ef9602d8dfd98749b4cf5549d6"
 }
