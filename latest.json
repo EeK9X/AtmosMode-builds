@@ -1,6 +1,6 @@
 {
-  "version": "3.1.5",
-  "notes": "Updates no longer need an access token (the old one is deleted)\nThe icon in About is drawn correctly\nAbout has an Update channel choice: Stable or Experimental",
-  "zip": "AtmosMode-3.1.5-portable.zip",
-  "sha256": "fe03175f860c5dff55fe4b529939fd653359f38c09e86089154fd167baea5072"
+  "version": "3.1.6",
+  "notes": "Options > Text size: 100% to 175%; the window opens at that size and its content scales when you make it wider or narrower",
+  "zip": "AtmosMode-3.1.6-portable.zip",
+  "sha256": "e1382b5c1d7547fd76f1182a63c05fdf6a337c31973d824bad42433aba4090ed"
 }
