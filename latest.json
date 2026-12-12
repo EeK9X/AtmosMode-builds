@@ -1,6 +1,6 @@
 {
-  "version": "4.0.0",
-  "notes": "Atmos Mode is now called Aether; your settings, games and shortcuts are kept\nFix 7.1 turns only the Denon off and on when switching inputs doesn't bring 7.1 back\nUpdate Atmos list: the Xbox store result shows, \"new\" counts only games new to your list, no empty gap\nOptions > Advanced: quick TV sound at shutdown and learning the Denon layout without saving it (off until ticked)\nOptions > Open DRIP finds DRIP\nDark drop-down lists, tick boxes and scroll bars",
-  "zip": "Aether-4.0.0-portable.zip",
-  "sha256": "06d3fe31ea866e2d16c914f1ccafaa70a6145ca746f5ff2ae122287d1090a14a"
+  "version": "4.0.1",
+  "notes": "Text is larger and easier to read (14 px, Windows 11 style)",
+  "zip": "Aether-4.0.1-portable.zip",
+  "sha256": "d8eea2cc45a566bc5c6009b58b659263fa49be431cf910815adea77b8e24efdd"
 }
