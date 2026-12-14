@@ -1,6 +1,6 @@
 {
-  "version": "4.1.1",
+  "version": "4.1.2",
   "notes": "Text size is now a slider: 70% to 200%.",
-  "zip": "Aether-4.1.1-portable.zip",
-  "sha256": "a74202cdac885508c6a35de72bf144c34a2658b83494dfef895d8dd540964ee5"
+  "zip": "Aether-4.1.2-portable.zip",
+  "sha256": "73a0e662e9068555000923a9c42e19899352fce8e5e9f2f7edfab5df99abb875"
 }
