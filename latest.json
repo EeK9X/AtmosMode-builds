@@ -1,6 +1,6 @@
 {
-  "version": "4.1.2",
-  "notes": "Text size is now a slider: 70% to 200%.",
-  "zip": "Aether-4.1.2-portable.zip",
-  "sha256": "73a0e662e9068555000923a9c42e19899352fce8e5e9f2f7edfab5df99abb875"
+  "version": "4.1.3",
+  "notes": "Text size slider has five stops (70%, 85%, 100%, 125%, 150%) with a dot at each stop and 100% in the middle.",
+  "zip": "Aether-4.1.3-portable.zip",
+  "sha256": "8eaa847a900c3579c77b1a53de17a7e139637b50a5070e7b635df7d8fda9bf39"
 }
