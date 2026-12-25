@@ -1,6 +1,6 @@
 {
-  "version": "4.1.4",
-  "notes": "Fixes the update error 'The new version has no portable zip' for copies that were on Experimental. If a newer version replaces the one you are about to install, the newer one is installed instead.",
-  "zip": "Aether-4.1.4-portable.zip",
-  "sha256": "496ff7d3d8c27640d95270dbecced2ff65c2ff15d651a033c5a95768b5dda64c"
+  "version": "4.1.5",
+  "notes": "Uninstall deletes only Aether's own files. Damaged or locked settings, games and marks are no longer lost. If Turn on fails, the Denon goes back to its earlier input. New: Settings, TV sound output. Closing Fix 7.1 partway turns the Denon back on.",
+  "zip": "Aether-4.1.5-portable.zip",
+  "sha256": "bcd3c43418d0b12bda61cefbcc08a705c51ae7381072716946ab3c7314636173"
 }
