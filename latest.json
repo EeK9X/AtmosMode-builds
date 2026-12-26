@@ -1,6 +1,6 @@
 {
-  "version": "4.1.5-rust.1",
-  "notes": "First preview of Aether rewritten in Rust. It does what Aether 4.1.5 does, starts faster and uses less memory.",
-  "zip": "Aether-Rust-4.1.5-rust.1-portable.zip",
-  "sha256": "923962d11d2a654474dabd7f8fbad107ba0bb38b4af9a300d5da994853ec8139"
+  "version": "4.1.5-rust.2",
+  "notes": "Safer with your files: \"Start fresh\" no longer brings back settings from an older copy, and an update or uninstall never touches another program's files. The silent sound that keeps the Denon awake no longer moves to the TV.",
+  "zip": "Aether-Rust-4.1.5-rust.2-portable.zip",
+  "sha256": "3c2ad7a1527dbb9c81a399281057be16ce8da033bf5c612123069f8971158b82"
 }
