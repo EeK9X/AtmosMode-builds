@@ -1,6 +1,6 @@
 {
-  "version": "4.1.6",
-  "notes": "Keep your settings safe: Aether no longer starts in a folder another program uses, and uninstall and updates leave other programs' files alone. Settings lost while the drive with your settings copy is not connected come back once it is. A setting you change while a game starts is no longer undone.",
-  "zip": "Aether-4.1.6-portable.zip",
-  "sha256": "8b723a2221475c73f136bb399c6161587a3375e0b472aff29aed234d1c863bd9"
+  "version": "4.1.7",
+  "notes": "Shorter texts, and a Guide link at the top right of every tab.",
+  "zip": "Aether-4.1.7-portable.zip",
+  "sha256": "801341adb43d90319fcffec90dfa78d58a06d34a5166fb7445f6f0174a26ce0b"
 }
