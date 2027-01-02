@@ -1,6 +1,6 @@
 {
-  "version": "4.1.7",
-  "notes": "Shorter texts, and a Guide link at the top right of every tab.",
-  "zip": "Aether-4.1.7-portable.zip",
-  "sha256": "801341adb43d90319fcffec90dfa78d58a06d34a5166fb7445f6f0174a26ce0b"
+  "version": "4.2.0",
+  "notes": "Tidier Settings with Advanced closed. Update button on Games tab, daily startup check.",
+  "zip": "Aether-4.2.0-portable.zip",
+  "sha256": "c8f44556e5be56d0253d449dfdd51b470fa79384c1a79833feceef14bca5de66"
 }

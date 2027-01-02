@@ -43,7 +43,7 @@ If Atmos doesn't turn off after a game closes: right-click the game > Choose the
 
 PCGamingWiki's list, the built-in list (Xbox store "Dolby Atmos" capability plus Dolby's game showcase), the Xbox store check for your games, and your own marks (they always win).
 
-Nothing goes online by itself: only Find installed games and Update Atmos list do, when you click them. When PCGamingWiki blocks the app, it asks you to save the page in your browser (Ctrl+S) and picks the file up by itself.
+Find installed games and Update Atmos list go online only when you click them. By itself Aether only looks for a newer version, once a day (see Updating). When PCGamingWiki blocks the app, it asks you to save the page in your browser (Ctrl+S) and picks the file up by itself.
 
 ## Denon and 7.1
 
@@ -71,9 +71,18 @@ If the app can't reach the Denon while it is on, or can't turn it back on, set t
 
 The communications device (headset) is never changed; if Windows moves it, it is put back. The layout Windows uses at the next start always stays TV-only, so restarting while Atmos is on is safe.
 
+## Advanced settings
+
+Settings > Advanced is closed until you click it. Both settings in it are off by default.
+
+- Quick shutdown: at a restart or shutdown with Atmos on, Aether only switches the sound back to the TV and leaves the display alone, if Windows will start TV-only anyway.
+- Unsaved layout: the first time Atmos turns on, Aether switches on the Denon display without Windows saving that layout. If that fails, Windows saves it as usual.
+
 ## Updating
 
-About > Check for updates. If there is a newer version, it shows what's new with Install update / Not now. Turn Atmos off first.
+Games > Check for updates. When there is a newer version, the button turns blue and names it. Click it to see what's new, then Install update or Not now. Turn Atmos off first.
+
+Aether also looks for a newer version about 10 seconds after it starts, at most once a day. It asks GitHub for one small file, so GitHub sees your IP address. Nothing else is sent, and nothing is downloaded or installed until you click. To turn this off, use About > Check at startup.
 
 Install update downloads it, checks its SHA-256, backs up your settings to `data\settings.pre-update`, replaces `Aether.exe` and `README.txt`, and restarts. If anything fails, the old version stays.
 
