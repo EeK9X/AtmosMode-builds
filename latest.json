@@ -1,6 +1,6 @@
 {
-  "version": "4.2.1",
-  "notes": "Setting descriptions also show when you move with Tab or the arrow keys.",
-  "zip": "Aether-4.2.1-portable.zip",
-  "sha256": "ec0d6107879c1848f17cfa9a6edf6ee680394ecb59aad6e9ca00725b9ff6af59"
+  "version": "4.2.2",
+  "notes": "Harmony Hub setup: the mouse wheel no longer changes the closed PC activity list.",
+  "zip": "Aether-4.2.2-portable.zip",
+  "sha256": "70de427fed03e693d9325a85938ff1f56c47476388c9ba125dfe95ea775cf057"
 }
