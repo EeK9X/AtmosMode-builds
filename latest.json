@@ -1,6 +1,6 @@
 {
-  "version": "4.2.0",
-  "notes": "Tidier Settings with Advanced closed. Update button on Games tab, daily startup check.",
-  "zip": "Aether-4.2.0-portable.zip",
-  "sha256": "c8f44556e5be56d0253d449dfdd51b470fa79384c1a79833feceef14bca5de66"
+  "version": "4.2.1",
+  "notes": "Setting descriptions also show when you move with Tab or the arrow keys.",
+  "zip": "Aether-4.2.1-portable.zip",
+  "sha256": "ec0d6107879c1848f17cfa9a6edf6ee680394ecb59aad6e9ca00725b9ff6af59"
 }
